@@ -25,7 +25,7 @@ This repository serves as the master portfolio for my **60-Day Data Analytics In
 Performed data cleaning and preprocessing on raw datasets by handling missing values, removing duplicate records, correcting inconsistent data formats, and preparing an analysis-ready dataset.
 
 **GitHub Repository:**
-🔗 https://github.com/priyanandini071-pixel/Data-Immersion-Wrangling.git
+https://github.com/pandumyakala29-crypto/Data-immersion-and-wrangling
 
 ### ✅ Task 2 – Exploratory Data Analysis & Business Intelligence
 
@@ -33,7 +33,7 @@ Performed data cleaning and preprocessing on raw datasets by handling missing va
 Conducted exploratory data analysis using Python and SQL to identify trends, answer business questions, and create meaningful visualizations for better decision-making.
 
 **GitHub Repository:**
-🔗 https://github.com/priyanandini071-pixel/Exploratory-Data-Analysis-EDA-Business-Intelligence.git
+🔗https://github.com/pandumyakala29-crypto/EDA-Business-Intelligence-Dashboard
 
 ### ✅ Task 3 – Deep-Dive Analysis & Interactive Dashboarding
 
@@ -41,15 +41,14 @@ Conducted exploratory data analysis using Python and SQL to identify trends, ans
 Defined key performance indicators (KPIs), performed advanced business analysis, and developed an interactive Power BI dashboard to visualize business performance.
 
 **GitHub Repository:**
-🔗 https://github.com/priyanandini071-pixel/Deep-Dive-Analysis-Interactive-Dashboarding.git
-
+https://github.com/pandumyakala29-crypto/Deep-Dive-Analysis-Interactive-Dashboarding
 ### ✅ Task 4 – Data Storytelling & Statistical Validation
 
 **About:**
 Presented business insights through an effective data story, created a professional presentation, and validated findings using statistical hypothesis testing.
 
 **GitHub Repository:**
-🔗 https://github.com/priyanandini071-pixel/Data-Storytelling-Statistical-Validation.git
+🔗 https://github.com/pandumyakala29-crypto/Data_Storytelling_Statistical_Validation
 
 ## 🛠 Technical Skills
 
@@ -124,11 +123,10 @@ This internship provided valuable hands-on experience in data analytics and stre
 
 ## 📬 Contact
 
-**Name:**  Priya Nandini
+**Name:**  Srivalli
 
-**GitHub:** https://github.com/priyanandini071-pixel
+**GitHub:** https://github.com/pandumyakala29-crypto
 
-**LinkedIn:** linkedin.com/in/priya-nandini-arravothu-a23587392
-
+**LinkedIn:** https://www.linkedin.com/in/srivalli-myakala-69b5b038b
 
 ⭐ **Thank you for visiting my Data Analyst Internship Portfolio!**

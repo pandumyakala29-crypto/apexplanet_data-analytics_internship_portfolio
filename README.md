@@ -124,12 +124,11 @@ This internship provided valuable hands-on experience in data analytics and stre
 
 ## 📬 Contact
 
-**Name:** Nandu
+**Name:**  Priya Nandini
 
-**GitHub:** https://github.com/YourUsername
+**GitHub:** https://github.com/priyanandini071-pixel
 
-**LinkedIn:** https://www.linkedin.com/in/YourLinkedIn
+**LinkedIn:** linkedin.com/in/priya-nandini-arravothu-a23587392
 
-**Email:** [your.email@example.com](mailto:your.email@example.com)
 
 ⭐ **Thank you for visiting my Data Analyst Internship Portfolio!**
